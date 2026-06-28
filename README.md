@@ -37,5 +37,5 @@ Próximamente — esta sección se actualizará con cada repositorio público qu
 ---
 
 <div align="center">
-<sub>Lima, Perú 🇵🇪 — ¿Tienes un proyecto en mente? Escríbenos en <a href="https://ldcssystems.com/contacto.html">nuestra web</a>.</sub>
+<sub>Perú 🇵🇪 — ¿Tienes un proyecto en mente? Escríbenos en <a href="https://ldcssystems.com/contacto.html">nuestra web</a>.</sub>
 </div>
